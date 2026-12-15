@@ -6,7 +6,7 @@
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white) ![Jetpack Compose](https://img.shields.io/badge/Compose-4285F4?logo=jetpackcompose&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white) ![Gradle](https://img.shields.io/badge/Gradle-02303A?logo=gradle&logoColor=white) ![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)
 
-[![Stars](https://img.shields.io/github/stars/adineo-cmd/openstock?style=flat&logo=github&label=stars)](https://github.com/adineo-cmd/openstock/stargazers) [![Last commit](https://img.shields.io/github/last-commit/adineo-cmd/openstock?style=flat)](https://github.com/adineo-cmd/openstock/commits)
+[![Stars](https://img.shields.io/github/stars/zenithal-409/openstock?style=flat&logo=github&label=stars)](https://github.com/zenithal-409/openstock/stargazers) [![Last commit](https://img.shields.io/github/last-commit/zenithal-409/openstock?style=flat)](https://github.com/zenithal-409/openstock/commits)
 
 [Quick start](#quick-start) · [How it works](#how-it-works) · [Features](#features)
 
