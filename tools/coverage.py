@@ -50,7 +50,7 @@ def badge(specs: list[dict], implemented: set[str], rows: int) -> str:
         f'<clipPath id="r"><rect width="{width}" height="20" rx="3" fill="#fff"/></clipPath>'
         f'<g clip-path="url(#r)">'
         f'<rect width="{lw}" height="20" fill="#555"/>'
-        f'<rect x="{lw}" width="{vw}" height="20" fill="#0a7d32"/>'
+        f'<rect x="{lw}" width="{vw}" height="20" fill="#3f372c"/>'
         f'<rect width="{width}" height="20" fill="url(#s)"/></g>'
         f'<g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" '
         f'font-size="110" text-rendering="geometricPrecision">'
